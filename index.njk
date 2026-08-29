@@ -1,0 +1,22 @@
+---
+layout: base.njk
+title: Jan Szejko
+---
+
+<h1>Jan Szejko</h1>
+
+<p>
+  I build things involving X, Y, and Z.
+</p>
+
+<h2>Projects</h2>
+
+{% for project in collections.projects | reverse %}
+<article>
+  <h3>
+    <a href="{{ project.url }}">{{ project.data.title }}</a>
+  </h3>
+
+  <p>{{ project.data.description }}</p>
+</article>
+{% endfor %}

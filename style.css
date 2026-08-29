@@ -1,0 +1,10 @@
+body {
+  max-width: 42rem;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  font: 18px/1.6 system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+}
