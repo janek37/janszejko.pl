@@ -1,6 +1,8 @@
 ---
 title: Story Engine Viewer
 description: A React app for viewing archived data of a defunct cooperative branching narrative engine.
+image: /images/viewer-main.png
+imageAlt: Story Engine Viewer displaying the list of stories
 order: 1
 ---
 

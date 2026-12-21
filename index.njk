@@ -12,10 +12,18 @@ title: Jan Szejko
 <h2>Projects</h2>
 
 {% for project in collections.projects | reverse %}
-<article>
+<article class="project">
   <h3>
     <a href="{{ project.url }}">{{ project.data.title }}</a>
   </h3>
+
+  {% if project.data.image %}
+    <img
+      src="{{ project.data.image }}"
+      alt="{{ project.data.imageAlt or '' }}"
+      loading="lazy"
+    >
+  {% endif %}
 
   <p>{{ project.data.description }}</p>
 </article>

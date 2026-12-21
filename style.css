@@ -11,6 +11,10 @@ a {
   color: inherit;
 }
 
+.project img {
+  display: block;
+}
+
 img {
   max-width: 100%;
   height: auto;
